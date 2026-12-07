@@ -1,9 +1,11 @@
 const emailInput = document.getElementById('email');
 const emailError = document.getElementById('email-error')
+const form = document.getElementById('validation-form')
 
 
 emailInput.addEventListener('input', validateEmail)
 emailInput.addEventListener('blur', validateEmail)
+form.addEventListener('', )
 
 
 function validateEmail() {
