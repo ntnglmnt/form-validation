@@ -5,7 +5,9 @@ const form = document.getElementById('validation-form')
 
 emailInput.addEventListener('input', validateEmail)
 emailInput.addEventListener('blur', validateEmail)
-form.addEventListener('', )
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+} )
 
 
 function validateEmail() {
