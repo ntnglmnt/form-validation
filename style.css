@@ -2,10 +2,10 @@ button:hover {
     background-color: gold;
 }
 
-input:user-invalid {
+input:user-invalid, select:user-invalid {
     border: 2px solid red;
 }
 
-input:user-valid {
+input:user-valid, select:user-valid {
     border: 2px solid rgb(0, 255, 0);
 }
