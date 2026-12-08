@@ -1,20 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
     <form id="validation-form" novalidate>
         <label for="email">Email</label>
         <input type="email" id="email" name="email" required>
-
         <span id="email-error"></span>
-
+        <br><br>
+        <label for="country">Country</label>
+        <select name="country" id="country" required>
+            
+            <option value="">Select country</option>
+            <option value="greece">Greece</option>
+            <option value="italy">Italy</option>
+            <option value="portugal">Portugal</option>
+        </select>
+        <span id="country-error"></span>
+        
+        <br><br>
         <button type="submit">Submit</button>
     </form>
+    <script src="./email-validation.js"></script>
+    <script src="./country-validation.js"></script>
     <script src="./validation.js"></script>
 </body>
+
 </html>
